@@ -1,0 +1,8 @@
+# lenorron7/mail-parser
+*.db
+*.sqlite
+.vscode/
+.cache/
+.pytest_cache/
+*.swp
+tmp/
